@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Trang chủ" />
+    <item
+        android:id="@+id/nav_friends"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Bạn bè" />
+    <item
+        android:id="@+id/nav_watch"
+        android:icon="@android:drawable/ic_media_play"
+        android:title="Video" />
+    <item
+        android:id="@+id/nav_marketplace"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Chợ" />
+    <item
+        android:id="@+id/nav_notifications"
+        android:icon="@android:drawable/ic_popup_reminder"
+        android:title="Thông báo" />
+    <item
+        android:id="@+id/nav_messages"
+        android:icon="@android:drawable/ic_dialog_email"
+        android:title="Tin nhắn" />
+    <item
+        android:id="@+id/nav_menu"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Menu" />
+</menu>
